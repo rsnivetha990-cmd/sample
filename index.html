@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savor | Modern Urban Dining</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0a0a0a;
+            --surface: #141414;
+            --gold: #D4AF37;
+            --gold-hover: #b59226;
+            --text: #f0f0f0;
+            --muted: #888;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+
+        /* NAVIGATION */
+        nav {
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: absolute;
+            top: 0; width: 90%;
+            z-index: 1000;
+            background: linear-gradient(to bottom, rgba(0,0,0,0.8), transparent);
+        }
+
+        .logo { font-size: 2rem; color: var(--gold); font-weight: 700; letter-spacing: 3px; font-style: italic; }
+        
+        .nav-links a {
+            color: white; text-decoration: none; margin-left: 40px;
+            font-size: 0.9rem; letter-spacing: 1px; text-transform: uppercase;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover { color: var(--gold); }
+        .nav-links .active { color: var(--gold); border-bottom: 1px solid var(--gold); padding-bottom: 5px; }
+
+        /* HERO SECTION */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1559339352-11d035aa65de?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* Parallax Effect */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        .hero h1 { font-size: 5rem; margin: 0; line-height: 1.1; }
+        .hero p { font-size: 1.5rem; letter-spacing: 3px; color: var(--gold); margin-top: 10px; font-style: italic; }
+
+        .cta-btn {
+            margin-top: 40px;
+            padding: 15px 40px;
+            background: transparent;
+            border: 2px solid var(--gold);
+            color: var(--gold);
+            font-size: 1rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            text-decoration: none;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+        .cta-btn:hover { background: var(--gold); color: black; }
+
+        /* FEATURED SECTION */
+        .featured { padding: 100px 10%; background: var(--surface); text-align: center; }
+        .section-title { font-size: 3rem; color: var(--gold); margin-bottom: 20px; }
+        .divider { width: 100px; height: 2px; background: var(--gold); margin: 0 auto 50px; }
+        
+        .grid-3 {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;
+        }
+        .feature-card { padding: 30px; border: 1px solid #333; transition: transform 0.3s; }
+        .feature-card:hover { transform: translateY(-10px); border-color: var(--gold); }
+        .feature-icon { font-size: 3rem; color: var(--gold); margin-bottom: 20px; }
+
+        /* FOOTER */
+        footer { padding: 50px; text-align: center; border-top: 1px solid #333; color: var(--muted); }
+
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">SAVOR</div>
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="reservation.html">Reservations</a>
+            <a href="about.html">Our Story</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Taste the<br>Extraordinary</h1>
+        <p>Fine Dining • Cocktails • Atmosphere</p>
+        <a href="reservation.html" class="cta-btn">Book Your Table</a>
+    </header>
+
+    <section class="featured">
+        <h2 class="section-title">The Experience</h2>
+        <div class="divider"></div>
+        <div class="grid-3">
+            <div class="feature-card">
+                <div class="feature-icon">✦</div>
+                <h3>Culinary Art</h3>
+                <p>Dishes crafted with passion using locally sourced, seasonal ingredients.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🍷</div>
+                <h3>Vintage Wines</h3>
+                <p>An award-winning cellar featuring over 300 labels from around the globe.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⚜️</div>
+                <h3>Ambiance</h3>
+                <p>Intimate lighting and modern acoustics designed for conversation.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 SAVOR Restaurant. 123 Culinary Ave, Metro City.</p>
+    </footer>
+
+</body>
+</html>

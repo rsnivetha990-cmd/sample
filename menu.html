@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savor | Menu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --bg: #0a0a0a; --gold: #D4AF37; --text: #f0f0f0; --surface: #141414; }
+        body { margin: 0; font-family: 'Montserrat', sans-serif; background-color: var(--bg); color: var(--text); }
+        
+        /* REUSED NAV STYLES (Ideally in a CSS file, but kept here for simplicity) */
+        nav { padding: 20px 5%; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #333; }
+        .logo { font-size: 1.5rem; color: var(--gold); font-family: 'Playfair Display'; font-weight: 700; font-style: italic; }
+        .nav-links a { color: white; text-decoration: none; margin-left: 30px; font-size: 0.8rem; text-transform: uppercase; }
+        .nav-links a:hover { color: var(--gold); }
+        .nav-links .active { color: var(--gold); }
+
+        .menu-header { text-align: center; padding: 60px 20px; background: var(--surface); }
+        h1 { font-family: 'Playfair Display'; font-size: 4rem; margin: 0; color: var(--gold); }
+        
+        .menu-category { max-width: 800px; margin: 50px auto; padding: 20px; }
+        .cat-title { font-family: 'Playfair Display'; font-size: 2rem; border-bottom: 2px solid var(--gold); display: inline-block; margin-bottom: 30px; }
+
+        .menu-item { display: flex; justify-content: space-between; margin-bottom: 40px; align-items: baseline; position: relative; }
+        .menu-item::after { content: ''; flex-grow: 1; border-bottom: 1px dotted #444; margin: 0 15px; order: 2; }
+        
+        .item-details { order: 1; max-width: 70%; }
+        .item-name { font-size: 1.2rem; font-weight: 600; margin: 0 0 5px 0; }
+        .item-desc { font-size: 0.9rem; color: #888; margin: 0; font-style: italic; }
+        
+        .item-price { order: 3; color: var(--gold); font-weight: 600; font-size: 1.2rem; }
+
+        .chef-note { text-align: center; margin: 50px; font-style: italic; color: #666; }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">SAVOR</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html" class="active">Menu</a>
+            <a href="reservation.html">Reservations</a>
+            <a href="about.html">Our Story</a>
+        </div>
+    </nav>
+
+    <div class="menu-header">
+        <h1>Seasonal Menu</h1>
+        <p>Curated by Chef Alexander</p>
+    </div>
+
+    <section class="menu-category">
+        <h2 class="cat-title">Appetizers</h2>
+        
+        <div class="menu-item">
+            <div class="item-details">
+                <h3 class="item-name">Wagyu Tartare</h3>
+                <p class="item-desc">Cured egg yolk, pickled mustard seeds, sourdough crisps.</p>
+            </div>
+            <span class="item-price">$24</span>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-details">
+                <h3 class="item-name">Burrata & Fig</h3>
+                <p class="item-desc">Aged balsamic, toasted hazelnuts, arugula.</p>
+            </div>
+            <span class="item-price">$19</span>
+        </div>
+    </section>
+
+    <section class="menu-category">
+        <h2 class="cat-title">Main Courses</h2>
+        
+        <div class="menu-item">
+            <div class="item-details">
+                <h3 class="item-name">Blackened Sea Bass</h3>
+                <p class="item-desc">Saffron risotto, charred asparagus, lemon butter foam.</p>
+            </div>
+            <span class="item-price">$38</span>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-details">
+                <h3 class="item-name">Herb-Crusted Lamb Rack</h3>
+                <p class="item-desc">Fondant potatoes, mint pea purée, red wine jus.</p>
+            </div>
+            <span class="item-price">$45</span>
+        </div>
+        
+        <div class="menu-item">
+            <div class="item-details">
+                <h3 class="item-name">Truffle Tagliatelle</h3>
+                <p class="item-desc">Hand-rolled pasta, wild mushrooms, shaved black truffle.</p>
+            </div>
+            <span class="item-price">$32</span>
+        </div>
+    </section>
+
+    <p class="chef-note">Vegan and gluten-free options available upon request.</p>
+
+</body>
+</html>
